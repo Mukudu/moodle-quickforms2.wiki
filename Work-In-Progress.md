@@ -50,6 +50,49 @@ Likely that this will be replicated in new files.
 * MDL-50484 - _getPersistantData() returns id with _persistant prefixed to element id.
 * MDL-55123 - corrected call to non-static functions in HTML_QuickForm to be PHP7.1-compliant
 
+### What's Going to break - lib/ but not in lib/pear/
+* ./formslib.php:require_once 'HTML/QuickForm.php';
+* ./formslib.php:require_once 'HTML/QuickForm/DHTMLRulesTableless.php';
+* ./formslib.php:require_once 'HTML/QuickForm/Renderer/Tableless.php';
+* ./formslib.php:require_once 'HTML/QuickForm/Rule.php';
+* ./formslib.php:        include_once('HTML/QuickForm/RuleRegistry.php');
+* ./form/url.php:require_once("HTML/QuickForm/text.php");
+* ./form/checkbox.php:require_once('HTML/QuickForm/checkbox.php');
+* ./form/button.php:require_once("HTML/QuickForm/button.php");
+* ./form/radio.php:require_once('HTML/QuickForm/radio.php');
+* ./form/dateselector.php:        include_once('HTML/QuickForm/Renderer/Default.php');
+* ./form/select.php:require_once('HTML/QuickForm/select.php');
+* ./form/filepicker.php:require_once("HTML/QuickForm/button.php");
+* ./form/header.php:require_once 'HTML/QuickForm/header.php';
+* ./form/warning.php:require_once("HTML/QuickForm/static.php");
+* ./form/duration.php:        include_once('HTML/QuickForm/Renderer/Default.php');
+* ./form/advcheckbox.php:require_once('HTML/QuickForm/advcheckbox.php');
+* ./form/password.php:require_once('HTML/QuickForm/password.php');
+* ./form/filemanager.php:require_once('HTML/QuickForm/element.php');
+* ./form/hidden.php:require_once('HTML/QuickForm/hidden.php');
+* ./form/submit.php:require_once("HTML/QuickForm/submit.php");
+* ./form/group.php:require_once("HTML/QuickForm/group.php");
+* ./form/group.php:        include_once('HTML/QuickForm/Renderer/Default.php');
+* ./form/group.php:            // Replicates the separator logic from 'pear/HTML/QuickForm/Renderer/Default.php'.
+* ./form/selectgroups.php:require_once('HTML/QuickForm/element.php');
+* ./form/text.php:require_once("HTML/QuickForm/text.php");
+* ./form/editor.php:require_once('HTML/QuickForm/element.php');
+* ./form/modgrade.php:require_once("HTML/QuickForm/element.php");
+* ./form/recaptcha.php:require_once('HTML/QuickForm/input.php');
+* ./form/listing.php:require_once("HTML/QuickForm/input.php");
+* ./form/grading.php:require_once("HTML/QuickForm/element.php");
+* ./form/selectwithlink.php:require_once('HTML/QuickForm/select.php');
+* ./form/textarea.php:require_once('HTML/QuickForm/textarea.php');
+* ./form/static.php:require_once("HTML/QuickForm/static.php");
+* ./form/datetimeselector.php:        include_once('HTML/QuickForm/Renderer/Default.php');
+* ./tests/formslib_test.php:        require_once('HTML/QuickForm/Rule/Range.php'); // Requires this pear stuff.
+
+### What's Going to break - Outside the lib folder
+* ./grade/grading/form/guide/guideeditor.php:require_once("HTML/QuickForm/input.php");
+* ./grade/grading/form/rubric/rubriceditor.php:require_once("HTML/QuickForm/input.php");
+* ./mod/wiki/editors/wikifiletable.php:require_once('HTML/QuickForm/element.php');
+* ./mod/assign/gradeform.php:require_once('HTML/QuickForm/input.php');
+
 ### Migration Attempt 
 * Replace lib/pear folder contents with updated PEAR libraries
 * Replaced Tableless libraries with QuickForm2 - in lib/formslib.php
