@@ -34,7 +34,7 @@ _Hacked Notes:_
 
 MDL-52285 - made all constructors PHP7 compatible
 
-Additionally **PEAR** libraries have been modified : 
+There is a mention of hacks to XML/Parser but library is not included in M3.2.  Additionally **PEAR** libraries have been modified : 
 
 __Changed constructors in classes PEAR and PEAR_ERROR to be _construct(). This has
 been already changed upstream in 1.10.0, remove this line after upgrade.__
