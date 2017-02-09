@@ -1,6 +1,9 @@
 # Work In Progress
 [QuickForm2 Migration Advise] (http://pear.php.net/manual/en/package.html.html-quickform2.qf-migration.php)
 
+## 8th/9th Feb 2017
+Having decided to upgrade my laptop whilst enjoying my birthday, it did not complete properly and I had to rescue a broken computer that is no longer the same :( 
+
 ## 7th Feb 2017
 Day off - my birthday - yeah - maybe
 
