@@ -10,8 +10,6 @@ The plan is to start by not breaking current functionality so that all current '
 
 This is a 'Proof Of Concept' project so don't expect much and be gentle with the comments :)
 
-Watch this space.
-
 ## Pages
 
-[Working Pages] (working_progress)
+[Working Pages] (Work-In-Progress)
