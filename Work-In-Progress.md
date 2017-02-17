@@ -1,7 +1,14 @@
 # Work In Progress
 [QuickForm2 Migration Advise] (http://pear.php.net/manual/en/package.html.html-quickform2.qf-migration.php)
 
-## 8th/9th Feb 2017
+## 16th Feb 2017
+Laptop issues nearly resolved - had to re-install.
+
+Working on class MoodleQuickForm (lib/form/moodlequickform.php) - removed QuickForm2 parent due to differences in call parameters between the different versions of QuickForm object methods.  QuickForm2 object being added as property of MoodleQuickForm as $_qform2.  The idea is to map the old calls into new calls.
+
+Only 2 hours done so not much accomplished.
+
+## 8th Feb 2017 
 Having decided to upgrade my laptop whilst enjoying my birthday, it did not complete properly and I had to rescue a broken computer that is no longer the same :( 
 
 ## 7th Feb 2017
